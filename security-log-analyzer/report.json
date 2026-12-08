@@ -1,0 +1,38 @@
+{
+  "events_processed": 14,
+  "invalid_rows": [
+    {
+      "line": 16,
+      "error": "Invalid isoformat string: 'invalid'"
+    }
+  ],
+  "threshold": 5,
+  "window_minutes": 10,
+  "alert_count": 3,
+  "alerts": [
+    {
+      "rule": "repeated_failures",
+      "timestamp": "2026-12-01T09:05:00+00:00",
+      "source_ip": "192.0.2.20",
+      "username": "bob",
+      "count": 5,
+      "severity": "medium"
+    },
+    {
+      "rule": "success_after_failures",
+      "timestamp": "2026-12-01T09:06:00+00:00",
+      "source_ip": "192.0.2.20",
+      "username": "bob",
+      "count": 5,
+      "severity": "high"
+    },
+    {
+      "rule": "possible_password_spray",
+      "timestamp": "2026-12-01T09:11:00+00:00",
+      "source_ip": "198.51.100.12",
+      "username": null,
+      "count": 5,
+      "severity": "medium"
+    }
+  ]
+}

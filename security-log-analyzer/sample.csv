@@ -1,0 +1,16 @@
+timestamp,username,source_ip,result
+2026-12-01T09:00:00Z,alice,192.0.2.10,success
+2026-12-01T09:01:00Z,bob,192.0.2.20,failure
+2026-12-01T09:02:00Z,bob,192.0.2.20,failure
+2026-12-01T09:03:00Z,bob,192.0.2.20,failure
+2026-12-01T09:04:00Z,bob,192.0.2.20,failure
+2026-12-01T09:05:00Z,bob,192.0.2.20,failure
+2026-12-01T09:06:00Z,bob,192.0.2.20,success
+2026-12-01T09:07:00Z,alice,198.51.100.12,failure
+2026-12-01T09:08:00Z,bob,198.51.100.12,failure
+2026-12-01T09:09:00Z,carol,198.51.100.12,failure
+2026-12-01T09:10:00Z,dave,198.51.100.12,failure
+2026-12-01T09:11:00Z,erin,198.51.100.12,failure
+2026-12-01T09:30:00Z,carol,203.0.113.1,failure
+2026-12-01T09:45:00Z,carol,203.0.113.1,success
+invalid,example,not-an-ip,failure

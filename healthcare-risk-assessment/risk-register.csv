@@ -1,0 +1,11 @@
+id,asset,threat,weakness,likelihood,impact,score,priority,safeguard,owner,mitigation,residual_likelihood,residual_impact,residual_score
+R01,EHR,Account takeover,No MFA for remote login,4,5,20,Critical,Technical,IT lead,Enable MFA and verify enrollment,2,5,10
+R02,Front desk PCs,Unauthorized access,Unattended unlocked sessions,4,4,16,High,Physical,Clinic manager,Enforce screen lock and privacy training,2,4,8
+R03,Backup service,Ransomware,Restore tests absent,4,5,20,Critical,Administrative,IT lead,Isolate backups and perform restore drills,2,4,8
+R04,EHR,Insider misuse,Shared accounts,3,5,15,High,Technical,Security officer,Assign unique accounts and review audit logs,2,4,8
+R05,Email,Phishing,Limited awareness training,4,4,16,High,Administrative,Security officer,Training and phishing reporting workflow,2,4,8
+R06,Export files,Data disclosure,Unencrypted local exports,3,5,15,High,Technical,IT lead,Encrypt storage and restrict exports,2,4,8
+R07,Vendor portal,Third-party breach,No documented vendor review,3,5,15,High,Administrative,Privacy officer,Review vendor safeguards and applicable BAA,2,5,10
+R08,Network closet,Device tampering,Door left unlocked,2,4,8,Medium,Physical,Facilities lead,Restrict access and maintain entry log,1,4,4
+R09,Endpoints,Malware,Delayed patching,4,4,16,High,Technical,IT lead,Set patch deadlines and verify coverage,2,4,8
+R10,Incident response,Delayed containment,No response drill,3,4,12,Medium,Administrative,Security officer,Create playbook and run tabletop drill,2,3,6
